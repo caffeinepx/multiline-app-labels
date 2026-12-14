@@ -1,0 +1,16 @@
+{
+  "uuid": "multiline-app-labels@caffeinepx",
+  "name": "Multi-Line App Labels",
+  "description": "Always show full multi-line app and folder labels in the GNOME Apps Grid without requiring hover.",
+  "url": "https://github.com/caffeinepx/multiline-app-labels",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "version": 1
+}
