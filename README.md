@@ -2,9 +2,8 @@
 
 A minimal GNOME Shell extension that makes app and folder labels in the Apps Grid always wrap onto multiple lines instead of getting cut off with `...` until you hover over them.
 
-- Does one thing, with no settings or extra UI.
 - Works on app icons, folder icons, and apps inside folders.
-- Leaves the Dash and Overview Search untouched.
+- Dash and Overview Search untouched.
 - Supports GNOME Shell 45 to 51.
 
 ## Install from Releases
